@@ -12,3 +12,13 @@ However, the amount of posts it waits for before sending to the dashboard can be
 If you are filtering posts to find from only a few blogs, or from blogs that post very infrequently, the extension could take VERY LONG to find enough posts. Changing the "posts per page" setting to 1 will make it show every post it finds as soon as it finds it, but the speed of new page loading is limited by tumblr.
 
 Basically every post you'd normally see on the dashboard is always sent to the dashboard, but the extension (instantly) removes every post from blogs not in an active channel.
+
+## Refresh warning
+When changing settings while the 'filter posts' switch is on, you may see a warning appear below the extension icon informing you that a refresh is required. This is because posts are completely removed when filtered. The only way to get them back is to refresh and filter through the pages again
+
+### TIP
+You can put a "/" and a number at the end of the url to start from that "page" on the dashboard
+
+For example, going to http://www.tumblr.com/dashboard/14 will start from "page" 14, or in other words 140 posts in. So if you've filtered through a bunch of pages and dont want to have to do that again, try this to start from an earlier time on the dash.
+
+Or if you're trying to filter to get posts from a very small number of blogs and it's taking forever to find them, you can try skipping past some pages manually
