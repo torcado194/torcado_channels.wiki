@@ -14,7 +14,9 @@ If you are filtering posts to find from only a few blogs, or from blogs that pos
 Basically every post you'd normally see on the dashboard is always sent to the dashboard, but the extension (instantly) removes every post from blogs not in an active channel.
 
 ## Refresh warning
-When changing settings while the 'filter posts' switch is on, you may see a warning appear below the extension icon informing you that a refresh is required. This is because posts are completely removed when filtered. The only way to get them back is to refresh and filter through the pages again
+When changing settings while the 'filter posts' switch is on, you may see a warning appear below the extension icon informing you that a refresh is required. This is because of a few reasons. The main reason is because posts are completely removed when filtered. The only way to get them back is to refresh and filter through the pages again. Another reason is to use the refresh as a built in "apply settings" button; If a refresh (or some other command) wasn't required to remove posts and you switched off a channel by accident, the post would be removed and you'd have to turn it back on and refresh anyway. Refreshing removes these annoyances.
+
+You can change a setting in the extension page (in the XKit popup) that will only hide posts instead of completely removing them. This will allow the extension to just show/hide posts when changing settings. THIS FUNCTION IS NOT IMPLEMENTED. WILL GREATLY HINDER PERFORMANCE AFTER FILTERING TOO MANY PAGES, AND DOESN'T ACTUALLY DO AS STATED, A REFRESH IS STILL REQUIRED TO APPLY CHANGES. I haven't decided whether I want to keep this option in or not, so for now it's just an empty option.
 
 ### TIP
 You can put a "/" and a number at the end of the url to start from that "page" on the dashboard
