@@ -11,9 +11,9 @@ Change:
 
 [                                       Beginning of channels array
  {                                      Beginning of channel object
-  "name":"#CHANNEL_NAME#"               Name of channel
-  "color":"#CHANNEL_COLOR#"             Color of Channel (in hexadecimal requiring '#')
-  "isOn":#BOOLEAN#                      On/Off State of channel, default: true
+  "name":"#CHANNEL_NAME#",              Name of channel
+  "color":"#CHANNEL_COLOR#",            Color of Channel (in hexadecimal requiring '#')
+  "isOn":#BOOLEAN#,                     On/Off State of channel, default: true
   "blogs":                              Array of blogs in the channel
           [                             Beginning of blogs array
            {                            Beginning of blog object
@@ -29,9 +29,9 @@ Change:
  },                                     End of channel object
                         //example object
  {					
-  "name":"friends"		
-  "color":"#c8fbb1"		
-  "isOn":true				
+  "name":"friends",		
+  "color":"#c8fbb1",		
+  "isOn":true,				
   "blogs":				
           [				
            {				
