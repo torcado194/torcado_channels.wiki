@@ -27,7 +27,7 @@ Change:
            }				
           ]                             End of blogs array
  },                                     End of channel object
-
+                        //example object
  {					
   "name":"friends"		
   "color":"#c8fbb1"		
