@@ -1,4 +1,4 @@
-The channel data in the code is an array of channels, which are nameless objects. Each object has 4 keys assigned to is: 2 strings (name and color), 1 boolean (isOn, whether the channel is active or not), and 1 array (the list of blogs in the channel). 
+The channel data in the code is an array of channels, which are nameless objects. Each object has 4 keys assigned to it: 2 strings (name and color), 1 boolean (isOn, whether the channel is active or not), and 1 array (the list of blogs in the channel). 
 
 ## Format
 ```
