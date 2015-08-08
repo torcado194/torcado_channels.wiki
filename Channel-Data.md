@@ -9,24 +9,24 @@ The channel data in the code is an array of channels, which are nameless objects
 Change:
 '##' variable data such as blog names
 
-[					Beginning of channels array
- {					Beginning of channel object
-  "name":"#CHANNEL_NAME#"		Name of channel
-  "color":"#CHANNEL_COLOR#"		Color of Channel (in hexadecimal requiring '#')
-  "isOn":#BOOLEAN#			On/Off State of channel, default: true
-  "blogs":				Array of blogs in the channel
-          [				Beginning of blogs array
-           {				Beginning of blog object
-            "name":"#BLOG_NAME#",	Name of blog
-            "key":"#BLOG_KEY#"		Key of blog (leave blank, unless you know a blog's "tumblelog-key" somehow)
-           },				End of blog object
+[                                       Beginning of channels array
+ {                                      Beginning of channel object
+  "name":"#CHANNEL_NAME#"               Name of channel
+  "color":"#CHANNEL_COLOR#"             Color of Channel (in hexadecimal requiring '#')
+  "isOn":#BOOLEAN#                      On/Off State of channel, default: true
+  "blogs":                              Array of blogs in the channel
+          [                             Beginning of blogs array
+           {                            Beginning of blog object
+            "name":"#BLOG_NAME#",       Name of blog
+            "key":"#BLOG_KEY#"          Key of blog (leave blank, unless you know a blog's "tumblelog-key" somehow)
+           },                           End of blog object
 
            {				
             "name":"#BLOG_NAME#",	
             "key":"#BLOG_KEY#"		
            }				
-          ]				End of blogs array
- },					End of channel object
+          ]                             End of blogs array
+ },                                     End of channel object
 
  {					
   "name":"friends"		
@@ -45,5 +45,5 @@ Change:
            }				
           ]
  }
-]					End of channels array
+]                                       End of channels array
 ```
